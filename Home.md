@@ -1,1 +1,1 @@
-Welcome to the MyWorlds wiki!
+The MyWorlds wiki is located [here](https://wiki.traincarts.net/p/MyWorlds).
